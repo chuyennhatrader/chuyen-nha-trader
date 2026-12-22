@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Quy tắc chung bắt buộc khi viết kịch bản và sản xuất video Chuyện Nhà Trader — dành cho đội sản xuất và AI đọc đồng bộ trước khi làm." />
+<link rel="icon" href="data:," />
+<title>Quy tắc chung làm video — Chuyện Nhà Trader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Noto+Serif:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f4f6f4; --surface:#ffffff; --surface-2:#eef3ef; --ink:#17211a; --muted:#55645a;
+    --line:#d9e2db; --green:#146c43; --green-deep:#0d4d2f; --green-soft:#e2f0e7;
+    --amber:#b45309; --amber-soft:#fdf0dd; --red:#b3261e; --red-soft:#fdecea;
+    --shadow:0 1px 2px rgba(13,40,24,.05),0 10px 30px -18px rgba(13,40,24,.28);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e130f; --surface:#161d17; --surface-2:#1c261e; --ink:#e8efe9; --muted:#a7b5aa;
+      --line:#2a362c; --green:#4cc38a; --green-deep:#8fd9ae; --green-soft:#1a2e21;
+      --amber:#f0b35e; --amber-soft:#33270f; --red:#f28b82; --red-soft:#3a1a17;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16.5px; line-height:1.65; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 72px}
+
+  /* ---------- Hero ---------- */
+  header.hero{
+    background:linear-gradient(150deg,var(--green-deep),var(--green) 72%);
+    color:#fff; margin:0 -20px; padding:44px 28px 36px;
+  }
+  @media (prefers-color-scheme: dark){
+    header.hero{background:linear-gradient(150deg,#0b2e1c,#14532d 72%);color:#eaf5ec}
+  }
+  .hero .brand{font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0 0 14px}
+  .hero h1{font-family:"Noto Serif",serif;font-weight:700;font-size:clamp(1.9rem,5.4vw,3rem);line-height:1.18;margin:0 0 16px}
+  .hero p.lede{margin:0 0 22px;font-size:1.05rem;line-height:1.6;max-width:44em;opacity:.95}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:8px}
+  .hero .meta span{
+    font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:999px;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  }
+  @media (min-width:960px){
+    header.hero{border-radius:0 0 24px 24px;padding:56px 48px 44px}
+  }
+
+  /* ---------- Intro / alert ---------- */
+  .alert{
+    margin:26px 0 0;background:var(--amber-soft);border:1px solid var(--line);
+    border-radius:16px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .alert svg{flex:none;margin-top:3px;color:var(--amber)}
+  .alert p{margin:0}
+  .alert strong{color:var(--amber)}
+
+  /* ---------- Quick specs ---------- */
+  h2.section-title{font-size:1.28rem;font-weight:800;margin:40px 0 6px;line-height:1.3}
+  p.section-sub{margin:0 0 18px;color:var(--muted)}
+  .specs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media (min-width:720px){ .specs{grid-template-columns:repeat(3,1fr)} }
+  .spec{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+  .spec .v{font-size:1.35rem;font-weight:900;color:var(--green);line-height:1.2}
+  .spec .k{font-size:.86rem;color:var(--muted);margin-top:4px;line-height:1.45}
+
+  /* ---------- TOC ---------- */
+  nav.toc{
+    position:sticky;top:0;z-index:20;margin:34px -20px 0;padding:10px 20px;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:8px;
+  }
+  nav.toc a{
+    display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border-radius:999px;
+    background:var(--surface);border:1px solid var(--line);color:var(--ink);
+    text-decoration:none;font-size:.88rem;font-weight:600;
+  }
+  nav.toc a b{color:var(--green);margin-right:6px}
+  nav.toc a.active{background:var(--green);border-color:var(--green);color:#fff}
+  nav.toc a.active b{color:#fff}
+  @media (prefers-color-scheme: dark){ nav.toc a.active{color:#0b1f13} nav.toc a.active b{color:#0b1f13} }
+  @media (max-width:719px){
+    nav.toc{position:static;display:grid;grid-template-columns:1fr 1fr;gap:8px;border-bottom:none}
+    nav.toc a{justify-content:flex-start;font-size:.84rem;padding:6px 12px}
+  }
+
+  /* ---------- Rule sections ---------- */
+  section.rule{
+    background:var(--surface);border:1px solid var(--line);border-radius:20px;
+    padding:26px 24px 14px;margin-top:22px;box-shadow:var(--shadow);
+    scroll-margin-top:76px;
+  }
+  .rule-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:8px}
+  .rule-letter{
+    flex:none;width:46px;height:46px;border-radius:14px;background:var(--green-soft);
+    color:var(--green);font-weight:900;font-size:1.25rem;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .rule-head h2{margin:2px 0 4px;font-size:1.22rem;font-weight:800;line-height:1.35}
+  .rule-head p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.55}
+  ul.check{list-style:none;margin:10px 0 12px;padding:0}
+  ul.check li{
+    position:relative;padding:11px 0 11px 38px;border-top:1px solid var(--line);
+  }
+  ul.check li:first-child{border-top:none}
+  ul.check li::before{
+    content:"";position:absolute;left:2px;top:16px;width:17px;height:17px;
+    border:2px solid var(--green);border-radius:5px;background:var(--surface);
+  }
+  ul.check li strong{font-weight:700}
+  .never{
+    background:var(--red-soft);border-radius:12px;padding:13px 16px;margin:4px 0 16px;
+    font-size:.96rem;
+  }
+  .never strong{color:var(--red)}
+  ul.check a{color:var(--green);font-weight:700;text-underline-offset:3px}
+  .prompt-template{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;margin:4px 0 16px;
+  }
+  .prompt-template h3{margin:0 0 10px;font-size:1rem;font-weight:800}
+  .prompt-template pre{
+    margin:0;white-space:pre-wrap;overflow-wrap:anywhere;
+    font:500 .92rem/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+
+  /* ---------- Usage / footer ---------- */
+  section.usage{
+    margin-top:34px;background:var(--green-soft);border:1px solid var(--line);
+    border-radius:20px;padding:26px 24px;scroll-margin-top:76px;
+  }
+  section.usage h2{margin:0 0 10px;font-size:1.22rem;font-weight:800}
+  section.usage p{margin:0 0 12px}
+  section.usage ol{margin:0 0 4px;padding-left:1.35em}
+  section.usage li{margin:6px 0}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  button.copy{
+    min-height:48px;padding:12px 22px;border:none;border-radius:999px;cursor:pointer;
+    background:var(--green);color:#fff;font:inherit;font-weight:700;font-size:.98rem;
+    display:inline-flex;align-items:center;gap:9px;
+  }
+  @media (prefers-color-scheme: dark){ button.copy{color:#0b1f13} }
+  button.copy:active{transform:scale(.98)}
+  .toast{
+    position:fixed;left:50%;transform:translate(-50%,16px);opacity:0;pointer-events:none;
+    bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:var(--ink);color:var(--bg);font-weight:600;font-size:.92rem;
+    padding:12px 20px;border-radius:18px;transition:opacity .25s,transform .25s;z-index:50;
+    max-width:calc(100vw - 40px);text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:20px}
+  footer p{margin:0 0 6px}
+  .brandline{font-family:"Noto Serif",serif;font-style:italic;font-size:1.02rem;color:var(--ink)}
+  @media print{
+    nav.toc,.actions,.toast{display:none}
+    body{background:#fff}
+    section.rule,section.usage{box-shadow:none;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="brand">Chuyện Nhà Trader</p>
+    <h1>Quy tắc chung làm video</h1>
+    <p class="lede">Checklist bắt buộc cho mọi kịch bản và video mới. Đội sản xuất và AI khác đọc kỹ trang này — cùng với hồ sơ nhân vật cố định — trước khi bắt tay làm, để mọi tập phim đồng bộ một chuẩn chất lượng.</p>
+    <div class="meta">
+      <span>Áp dụng cho mọi kịch bản mới</span>
+      <span>Tự kiểm tra trước khi gửi duyệt</span>
+      <span>Cập nhật 20/12/2026 — bổ sung bài học bàn giao video 02</span>
+    </div>
+  </header>
+
+  <div class="alert" role="note">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+    <p>Đây là <strong>lịch sử lỗi thật</strong> rút ra từ video 01 “7 cuộc gọi nhỡ của mẹ” và ghi chú bàn giao sản xuất video 02 “Ba lần lệnh cuối” ngày 20/12/2026 (đặc biệt các mục lỗi còn tồn tại, bài học rút ra và QA bổ sung sau Tập 4–5). Người viết kịch bản và đội sản xuất phải đối chiếu từng mục trước khi gửi duyệt — <strong>không được lặp lại các lỗi này</strong>.</p>
+  </div>
+
+  <h2 class="section-title">Thông số khóa nhanh</h2>
+  <p class="section-sub">Sáu con số phải đúng ở mọi video, không cần tra lại trong từng mục.</p>
+  <div class="specs">
+    <div class="spec"><div class="v">720 × 1280</div><div class="k">Khung dọc 9:16, 24fps</div></div>
+    <div class="spec"><div class="v">&lt; 60 giây</div><div class="k">Mỗi tập ngắn, tính cả thẻ cuối</div></div>
+    <div class="spec"><div class="v">3 giây đầu</div><div class="k">Phải có điểm nhấn giữ người xem</div></div>
+    <div class="spec"><div class="v">≥ 80 từ</div><div class="k">Caption: hook – diễn biến – ý nghĩa – câu hỏi thật</div></div>
+    <div class="spec"><div class="v">&lt; 50MB</div><div class="k">File gửi duyệt ưu tiên dưới mức này</div></div>
+    <div class="spec"><div class="v">5 video đầu</div><div class="k">Gửi Sếp Thịnh duyệt trước khi đăng</div></div>
+  </div>
+
+  <nav class="toc" aria-label="Mục lục quy tắc">
+    <a href="#a"><b>A</b>Nội dung &amp; duyệt</a>
+    <a href="#b"><b>B</b>Thời gian &amp; ánh sáng</a>
+    <a href="#c"><b>C</b>Điện thoại &amp; biểu đồ</a>
+    <a href="#d"><b>D</b>Không phụ đề thoại</a>
+    <a href="#e"><b>E</b>Nhắn tin &amp; gọi điện</a>
+    <a href="#f"><b>F</b>Nhân vật &amp; âm thanh</a>
+    <a href="#g"><b>G</b>Tập ngắn &amp; bản dài</a>
+    <a href="#h"><b>H</b>QA trước khi gửi</a>
+    <a href="#i"><b>I</b>Đạo cụ &amp; chữ viết tay</a>
+    <a href="#cach-dung"><b>→</b>Cách dùng</a>
+  </nav>
+
+  <main id="rules">
+
+  <section class="rule" id="a">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">A</div>
+      <div>
+        <h2>Nội dung và duyệt</h2>
+        <p>Câu chuyện chạm vào người xem, giao dịch chỉ là bối cảnh chung chung — và không ai tự ý đăng.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li>Chỉ nói giao dịch <strong>chung chung</strong>. Không sản phẩm, mã, khung thời gian, mức giá, tên/logo sàn, ứng dụng, ngân hàng, thương hiệu thật, tín hiệu, hứa lợi nhuận.</li>
+      <li>Điểm nhấn <strong>3 giây đầu</strong>, nỗi đau, mong muốn, người bị ảnh hưởng, lựa chọn khó ở cao trào và câu chốt đã ghi rõ.</li>
+      <li><strong>5 video đầu tiên</strong> gửi Sếp Thịnh duyệt trước khi đăng. Kịch bản duyệt trước khi render; video đầy đủ duyệt trước khi đăng / lên lịch tập ngắn.</li>
+      <li>Làm <strong>một video / tập</strong>, chờ duyệt, mới làm tiếp theo cổng duyệt đã chốt. Không tự đăng cứu, không tự khôi phục ca tự động / báo cáo.</li>
+    </ul>
+  </section>
+
+  <section class="rule" id="b">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">B</div>
+      <div>
+        <h2>Thời gian, ánh sáng, mạch cảnh</h2>
+        <p>Người xem phải luôn biết đang là lúc nào trong ngày — mọi cảnh khớp nhau như một dòng thời gian thật.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li>Mỗi cảnh ghi rõ <strong>sáng / chiều / tối / đêm</strong>, nguồn sáng, thời tiết và quan hệ thời gian với cảnh trước.</li>
+      <li>Cảnh song song / hồi tưởng gần nhau <strong>đồng nhất</strong> thời điểm, hướng sáng, nhiệt màu, thời tiết. Không để người giao dịch buổi tối còn người thân buổi sáng nếu không có dấu hiệu chuyển thời gian rõ ràng.</li>
+      <li>Nếu cố ý đổi thời điểm, kịch bản ghi <strong>dấu hiệu chuyển cảnh rõ ràng</strong>. QA khung hình tại mọi điểm nối cảnh.</li>
+    </ul>
+  </section>
+
+  <section class="rule" id="c">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">C</div>
+      <div>
+        <h2>Điện thoại, biểu đồ, số dư phải rõ và trực quan</h2>
+        <p>Mọi thông tin trên màn hình đọc được ngay ở kích thước điện thoại — nhưng không lộ bất kỳ sản phẩm cụ thể nào.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li>Điện thoại / tin nhắn <strong>đọc rõ ngay trên màn hình</strong>: tên người gọi, số cuộc gọi nhỡ, nội dung tin nhắn quan trọng. Ưu tiên đồ họa hậu kỳ sắc nét, không để AI sinh chữ nhỏ méo / mờ.</li>
+      <li>Biểu đồ rõ <strong>nến xanh / đỏ</strong>, xu hướng và chuyển động giá; không làm mờ toàn bộ biểu đồ. Nhưng tuyệt đối không hiện sản phẩm, mã, khung thời gian, mức giá, logo hay thương hiệu.</li>
+      <li>Số dư <strong>biến động bằng hình</strong>: số chạy liên tục, màu, mũi tên, phần trăm nếu không rối, đồng bộ biểu đồ và phản ứng nhân vật. Không thay số tĩnh này sang số tĩnh khác.</li>
+      <li>Số dư là <strong>hư cấu của nhân vật</strong>, không trình bày như kết quả thật hay lời hứa lợi nhuận.</li>
+      <li>Nhóm chat làm mờ tên / nội dung thật; chỉ giữ không khí cần cho câu chuyện.</li>
+      <li>Đồ họa hậu kỳ phải <strong>nằm đúng vị trí vật lý của đạo cụ</strong>: chữ giấy nhớ nằm trên chính tờ giấy cạnh màn hình / trong tay nhân vật, tin nhắn nằm trên màn hình điện thoại đang cầm — không phủ thành thẻ chữ nổi ở góc khung hình cho dễ đọc (lỗi Tập 1–3 video 02).</li>
+      <li><strong>Đồng hồ phải cận cảnh rõ nét ở mọi mốc giờ quan trọng</strong> của mạch truyện (21:00, 0:00, 2:30, 5:00…): thấy rõ kim/số, khớp ánh sáng cảnh; nhãn giờ hậu kỳ chỉ hỗ trợ, không thay cận cảnh đồng hồ. Mốc giờ lặp lại ở cảnh sau phải cùng góc máy để khán giả nhận ra vòng lặp.</li>
+      <li><strong>Hướng biểu đồ phải khớp trạng thái lệnh và số dư</strong> tại đúng nhịp đó: lệnh đang âm thì nến đỏ đi xuống, kể cả ở đoạn click đóng lệnh; chỉ khi kịch bản ghi giá quay đầu mới chuyển xanh. Không để biểu đồ xanh đi lên trong lúc nhân vật đang gồng lỗ (lỗi cuối Cảnh 5 video 02).</li>
+    </ul>
+  </section>
+
+  <section class="rule" id="d">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">D</div>
+      <div>
+        <h2>Không phụ đề thoại</h2>
+        <p>Chữ trên màn hình chỉ thuộc về đạo cụ và câu chuyện — lời thoại để tai nghe, không để mắt đọc.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li><strong>Không chạy phụ đề</strong> khớp từng câu thoại dưới màn hình.</li>
+      <li>Chỉ giữ chữ thuộc đạo cụ / câu chuyện: màn hình điện thoại, tin nhắn, số dư, mốc thời gian, thẻ cuối tập, câu hỏi cuối và dòng miễn trừ.</li>
+      <li>Vì không có phụ đề thoại, thoại phải <strong>ngắn, rõ nghĩa, dễ nghe</strong>, một người nói tại một thời điểm, không chồng tiếng.</li>
+      <li>Rà chính tả mọi chữ trên đạo cụ / overlay / thẻ cuối.</li>
+    </ul>
+  </section>
+
+  <section class="rule" id="e">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">E</div>
+      <div>
+        <h2>Nhắn tin và gọi điện phải phân biệt rõ</h2>
+        <p>Tắt tiếng vẫn hiểu nhân vật đang nhắn hay đang gọi; bật tiếng thì miệng khớp từng câu.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li>Mỗi cảnh liên lạc ghi rõ kênh: <strong>đọc tin nhắn, gửi tin nhắn, cuộc gọi đến, cuộc gọi đi, loa ngoài hay nói trực tiếp</strong>.</li>
+      <li><strong>Đọc tin nhắn:</strong> cận cảnh bong bóng tin rõ nét, nhân vật nhìn màn hình, miệng khép, ô nhập trống nếu chưa trả lời. Giọng đọc tin là tách hình–tiếng, nhân vật không nhép theo.</li>
+      <li><strong>Chuyển sang gọi:</strong> ghi hành động bấm gọi, màn hình “Đang gọi…”, tiếng chuông chờ, bộ đếm cuộc gọi.</li>
+      <li><strong>Gọi trực tiếp:</strong> áp điện thoại vào tai rồi mới nói; miệng khớp đúng lời. Khi nghe người kia, miệng khép, chỉ phản ứng bằng mắt / nét mặt; giọng qua điện thoại có chất tiếng điện thoại.</li>
+      <li>QA tắt tiếng vẫn hiểu đang nhắn tin hay gọi điện; bật tiếng kiểm tra miệng khớp từng câu, người nghe không nhép theo.</li>
+    </ul>
+    <p class="never"><strong>Tuyệt đối không</strong> lồng TTS / thoại mới lên footage miệng đang mấp máy theo câu khác. Nếu chưa render được lip-sync, dùng cận cảnh điện thoại, góc sau lưng / nghiêng che miệng hoặc khung nghe máy miệng khép, và ghi rõ là bản tạm.</p>
+  </section>
+
+  <section class="rule" id="f">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">F</div>
+      <div>
+        <h2>Nhân vật, thoại, âm thanh</h2>
+        <p>Một dàn nhân vật cố định xuyên suốt mọi tập — mặt, trang phục, giọng không đổi.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li><strong>Khóa mặt, vóc dáng, trang phục cơ bản, giọng và vùng miền</strong> của từng nhân vật bằng ảnh tham chiếu xuyên suốt (theo hồ sơ nhân vật cố định).</li>
+      <li>Một người nói tại một thời điểm; người không nói <strong>miệng khép</strong>, không nhép theo.</li>
+      <li>Giọng qua điện thoại / tin nhắn / giọng nền tách hình–tiếng; hình kết câu chốt không ai nhép miệng.</li>
+      <li>Nhạc nhẹ không bản quyền, giảm dưới thoại. Giữ <strong>khoảng lặng quan trọng</strong> trước / sau câu đắt.</li>
+      <li>Không khóc lóc / phán xét quá mức; cảm xúc tiết chế, kết không tô hồng giàu lên. <strong>Khóc phải tiết chế</strong>: rưng rưng, mắt đỏ, lặng đi — không khóc rõ thành tiếng hay méo mặt quá mức kịch bản (lỗi một số khung Cảnh 5 video 02).</li>
+      <li><strong>Nghe duyệt thoại từng chữ</strong> trước khi gửi/đăng: nghe toàn bộ tập, đối chiếu từng câu khóa với kịch bản và độ khớp miệng. QA hình (contact sheet) không thay được QA tiếng; thoại chưa nghe kiểm chứng thì chưa gọi là đạt. Âm thanh đắt (chuông, tiếng cửa, gà gáy báo sáng…) cũng phải nghe kiểm chứng, không chỉ dựng theo timeline.</li>
+      <li>Nhịp hành động/âm thanh khóa theo frame thật: hạ độ sáng màn hình khi người thân đi qua, dừng nhạc một nhịp quanh click đóng lệnh, khoảng lặng không nhạc đúng độ dài kịch bản (ví dụ trọn 3 giây ôm mặt) — không để “gần đúng”.</li>
+    </ul>
+  </section>
+
+  <section class="rule" id="g">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">G</div>
+      <div>
+        <h2>Tập ngắn và bản dài</h2>
+        <p>Bản dài là câu chuyện trọn vẹn; tập ngắn là những lát cắt sạch, dẫn người xem về bản đầy đủ.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li>Mỗi tập <strong>dưới 60 giây</strong> gồm thẻ cuối, tên phim + số tập rõ ràng, thẻ cuối có móc sang tập sau.</li>
+      <li>Cắt <strong>hết câu</strong>, ưu tiên hết đoạn hội thoại; không cắt cụt thoại, phản ứng hay khoảng lặng quan trọng.</li>
+      <li>Bản dài ghép bỏ thẻ chuyển tập, mạch liền; không cắt giữa câu / hội thoại.</li>
+      <li>Tập ngắn đăng sau video dài theo lịch Sếp Thịnh duyệt; caption và bình luận ghim có <strong>link bản đầy đủ</strong>.</li>
+      <li>Caption <strong>tối thiểu 80 từ</strong>, đủ hook, diễn biến, ý nghĩa, kết thúc / câu hỏi thật; không giật tít sai sự thật, không khoe tiền.</li>
+    </ul>
+  </section>
+
+  <section class="rule" id="h">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">H</div>
+      <div>
+        <h2>QA trước khi gửi duyệt</h2>
+        <p>Bước cuối cùng trước khi bấm gửi — rà từng khung hình, báo cáo thẳng lỗi còn tồn tại.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li>Kiểm tra khung hình <strong>đầu / giữa / cuối</strong>, mọi điểm nối cảnh, mặt, miệng, tay / chân, đạo cụ, POV, ánh sáng / thời gian.</li>
+      <li>Kiểm tra điện thoại / biểu đồ / số dư ở <strong>kích thước xem điện thoại</strong>.</li>
+      <li>Kiểm tra không còn phụ đề thoại sót lại, không sản phẩm cụ thể, không logo / thương hiệu.</li>
+      <li>Dọc <strong>720×1280, 9:16, 24fps</strong>; file gửi duyệt ưu tiên dưới 50MB.</li>
+      <li>QA đạo cụ gieo–gặt bằng contact sheet: phải trích được ít nhất một khung mà <strong>tắt tiếng vẫn nhận diện được đạo cụ và ý nghĩa của nó</strong>; không có khung đó thì dựng lại riêng đoạn đạo cụ trước khi ghép bản gửi duyệt (xem mục I).</li>
+      <li>QA chuyển động liên tục của đoạn đạo cụ (không chỉ ảnh tĩnh): tiếp xúc tay–vật, ngón tay, bóng đổ, độ cong giấy, hướng sáng, tính liên tục trước/sau hành động. Trông như ảnh tĩnh phóng dần thì chưa đạt (xem mục I).</li>
+      <li>Nghe duyệt toàn bộ thoại từng chữ và âm thanh đắt; kiểm tra hướng biểu đồ khớp lệnh/số dư, đồng hồ cận rõ ở mọi mốc giờ, đồ họa nằm đúng trên đạo cụ vật lý.</li>
+      <li>Báo cáo rõ lỗi còn tồn tại, kể cả đoạn nào đang là giải pháp tạm (ảnh tĩnh đẩy máy, chữ chưa nằm trên đạo cụ…). <strong>Không gọi bản tạm là bản đạt.</strong></li>
+    </ul>
+  </section>
+
+
+  <section class="rule" id="i">
+    <div class="rule-head">
+      <div class="rule-letter" aria-hidden="true">I</div>
+      <div>
+        <h2>Đạo cụ gieo–gặt, chữ viết tay và hành động thật</h2>
+        <p>Bài học đắt nhất từ video 02 “Ba lần lệnh cuối” (Tập 4–5): đạo cụ mang ý nghĩa phải nhìn rõ, chữ viết tay phải là mực thật trên giấy, và hành động quan trọng phải chuyển động thật.</p>
+      </div>
+    </div>
+    <ul class="check">
+      <li><strong>Đạo cụ gieo–gặt phải đọc được rõ, không chỉ “có xuất hiện”.</strong> Bất kỳ đạo cụ/hành động nào giải thích động cơ hoặc là điểm cảm xúc của cảnh (phần cơm phủ màng bọc trong tủ lạnh, sổ tay quy tắc, giấy nhớ, điện thoại để ngoài phòng ăn, đồng hồ, mâm cơm nóng, máy tính đã đóng…) đều phải khóa trong prompt và timeline: cỡ cảnh/cận cảnh, vị trí trong khung, ánh sáng chiếu vào đạo cụ, <strong>giữ hình tối thiểu khoảng 1,5–2 giây</strong>, và <strong>phản ứng của nhân vật ngay trước/sau</strong> khi nhìn thấy đạo cụ. Xuất hiện thoáng qua khiến người xem không hiểu vì sao nhân vật đứng lặng rồi nói thật là chưa đạt.</li>
+      <li><strong>Chữ viết tay phải là mực thật trên chính bề mặt giấy trong cảnh</strong> — sổ tay, giấy nhớ, ghi chú dán máy, thư tay, bảng viết tay. Không font chữ in, không text overlay phẳng, không đặt chữ như phụ đề/thẻ đồ họa nổi trên khung hình, kể cả ở cận cảnh hay tiền cảnh.</li>
+      <li><strong>Hành động viết phải như viết thật:</strong> tay cầm bút đúng tư thế, đầu bút chạm giấy, nét mực xuất hiện dần theo chuyển động của tay và đầu bút, nhấc bút/chuyển dòng tự nhiên, tay còn lại giữ giấy/sổ, giấy hơi cong hoặc xê dịch nhẹ theo lực tay. Không để cả đoạn chữ hiện sẵn, hiện từng dòng như gõ máy, hay tay lướt trên trang trống rồi chữ tự xuất hiện.</li>
+      <li>Chữ viết tay mang <strong>dấu vết vật lý của cảnh</strong>: nét không đều hoàn hảo như font, mực thấm nhẹ trên giấy, biến dạng theo phối cảnh và độ cong trang, cùng ánh sáng, bóng tay/bút, độ mờ nét và chất liệu giấy với vật xung quanh. Giấy nhớ có mép giấy, cong/xoăn góc, bóng đổ, vị trí dán thật; cùng một tờ giấy, cùng nội dung ở mọi lần xuất hiện.</li>
+      <li>Vẫn phải <strong>đọc rõ và đúng chính tả tiếng Việt</strong>: ưu tiên góc cận qua vai/trên cao thấy tay, bút, trang giấy và chữ đang hình thành; viết xong giữ hình 1,5–2 giây để đọc trọn nội dung.</li>
+      <li>QA chữ viết tay bằng <strong>ba khung</strong>: trước khi viết (trang trống/mới viết một phần), giữa lúc đầu bút đang tạo nét, và sau khi viết xong. Một trong ba khung lộ font in, overlay, chữ không khớp chuyển động bút, hoặc giấy nhớ thiếu tính vật lý thì dựng lại riêng đoạn viết/dán giấy trước khi ghép bản gửi duyệt.</li>
+      <li><strong>Đạo cụ có hành động vật lý quan trọng phải là clip chuyển động thật trong cảnh</strong>: viết sổ, bóc/dán/miết giấy nhớ, mở tủ lạnh đặt/lấy phần cơm, đóng máy, cầm điện thoại đặt ra kệ, phủ màng bọc, đặt bát/xôi/cốc nước. Riêng giấy nhớ phải thấy tay cầm mép giấy, đặt lên bề mặt, ngón tay miết cho giấy bám, giấy cong/xoăn thay đổi theo lực tay, bóng tay và giấy chuyển động cùng ánh sáng cảnh.</li>
+      <li>Khi lập kế hoạch, <strong>tạo và QA trước các take khó</strong> về tay/chữ viết tay/đạo cụ gieo–gặt, dự trù số lần tạo lại trong hạn mức — đừng để đến cuối mới phát hiện không còn khả năng tạo clip chuyển động. Trước mỗi video mới, đọc lại mục này và đưa yêu cầu vào prompt/timeline/QA ngay từ đầu.</li>
+    </ul>
+    <p class="never"><strong>Tuyệt đối không</strong> thay clip hành động đạo cụ bằng ảnh tĩnh, ảnh neo, freeze frame, zoom/push-in/Ken Burns hoặc text overlay — trừ khi người duyệt chấp nhận rõ ràng đó là bản tạm. Nếu giới hạn công cụ/hạn mức khiến chưa tạo được clip thật, phải báo rõ ngay trong bản gửi duyệt đoạn nào đang là ảnh tĩnh đẩy máy/giải pháp tạm, ghi việc còn nợ cần dựng lại, và không gọi bản đó là bản đạt cuối cùng.</p>
+  </section>
+
+
+  </main>
+
+  <section class="usage" id="cach-dung">
+    <h2>Cách dùng trong kịch bản sau này</h2>
+    <p>Mỗi file kịch bản chỉ cần chèn <strong>2 đường link</strong> ở đầu file:</p>
+    <ol>
+      <li><strong>Hồ sơ nhân vật cố định</strong> — mô tả chi tiết và ảnh mẫu các nhân vật đã khóa.</li>
+      <li><strong>Quy tắc chung làm video</strong> — chính trang này.</li>
+    </ol>
+    <p style="margin-top:12px">Đội sản xuất và AI khác đọc 2 link trước khi làm. Kịch bản không cần giải thích lại toàn bộ quy tắc chung.</p>
+  </section>
+
+  <div class="actions">
+    <button class="copy" id="copyBtn" type="button">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      Sao chép toàn bộ quy tắc (văn bản)
+    </button>
+  </div>
+
+  <footer>
+    <p class="brandline">“Tony muốn Phát Tài, nhưng An chỉ mong nhà mình bình an.”</p>
+    <p>Quy tắc chung làm video — Chuyện Nhà Trader. Bản quy tắc áp dụng cho mọi kịch bản mới; khi có yêu cầu sửa mới, trang này được cập nhật tại cùng một địa chỉ.</p>
+  </footer>
+
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Copy the full rules as plain text for pasting into scripts / AI prompts.
+  var btn = document.getElementById('copyBtn');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+  function rulesText(){
+    var lines = ['QUY TẮC CHUNG LÀM VIDEO — CHUYỆN NHÀ TRADER',
+      'Checklist bắt buộc cho mọi kịch bản và video mới. Tự kiểm tra trước khi gửi duyệt.',''];
+    document.querySelectorAll('section.rule').forEach(function(sec){
+      var h = sec.querySelector('h2');
+      var letter = sec.querySelector('.rule-letter');
+      lines.push((letter ? letter.textContent.trim() + '. ' : '') + h.textContent.trim());
+      sec.querySelectorAll('ul.check li').forEach(function(li){
+        lines.push('- [ ] ' + li.textContent.trim().replace(/\s+/g,' '));
+      });
+      var template = sec.querySelector('.prompt-template');
+      if (template) {
+        lines.push(template.querySelector('h3').textContent.trim() + ':');
+        lines.push(template.querySelector('pre').textContent.trim());
+      }
+      var never = sec.querySelector('.never');
+      if (never) lines.push('- [ ] ' + never.textContent.trim().replace(/\s+/g,' '));
+      lines.push('');
+    });
+    lines.push('CÁCH DÙNG: Mỗi file kịch bản chỉ cần chèn 2 đường link ở đầu file: (1) Hồ sơ nhân vật cố định, (2) Quy tắc chung làm video. Đội sản xuất và AI khác đọc 2 link trước khi làm.');
+    return lines.join('\n');
+  }
+  btn.addEventListener('click', function(){
+    var text = rulesText();
+    function done(){ showToast('Đã sao chép toàn bộ quy tắc — dán vào kịch bản hoặc prompt AI.'); }
+    function fail(){ showToast('Chưa sao chép được, anh thử lại giúp em.'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy') ? done() : fail(); }
+      catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Scrollspy for the sticky table of contents.
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  var byId = {};
+  links.forEach(function(a){ byId[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          links.forEach(function(a){ a.classList.remove('active'); });
+          var a = byId[en.target.id];
+          if (a) a.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    document.querySelectorAll('section.rule, section.usage').forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
