@@ -90,3 +90,43 @@ Mỗi tập ghi tên phim, số tập, tóm tắt cảnh, link bản đầy đ�
 - Mở đầu 3 giây phải có sự cố nhìn thấy được, không sinh hoạt phẳng.
 - Link đồng bộ dùng GitHub công khai, không Drive.
 - Cuộc gọi video tách rõ màn hình mẹ, tiếng qua điện thoại, người nghe miệng khép.
+
+---
+
+# BẢN MỞ RỘNG CHI TIẾT TỪNG CẢNH — sửa 22/12/2026 theo góp ý Sếp Thịnh
+
+> Bài học ghi lại: nội dung một cảnh quá ít sẽ tạo khoảng trống, gây nhàm chán. Mỗi cảnh phải có timeline giây, hành động liên tục, phản ứng, thoại nối nhau, đạo cụ gieo–gặt và điểm chuyển cảnh. Cảnh 1 quan trọng nhất, phải có hook rõ trong 3 giây đầu để giữ chân người xem: sự cố nhìn thấy được + câu hỏi chưa trả lời + xung đột gia đình/giao dịch sắp tới.
+
+## Cảnh 1 mở rộng — Hook 3 giây: Trần nhà gọi điện, điện thoại giao dịch rung cùng lúc
+- **0:00–0:03 Hook hình ảnh:** Cận màn hình điện thoại Tony, cuộc gọi video Mẹ Phúc chỉ hiện trần nhà quê và quạt trần quay. Tiếng mẹ vang qua loa ngoài: “Tony ơi, sao mẹ chỉ thấy trần nhà, con đâu rồi?” Ngay cạnh điện thoại, máy giao dịch rung, tin Khánh hiện: “Vào nhanh Tony!” Hai màn hình cạnh nhau: một bên mẹ, một bên FOMO.
+- **0:03–0:08:** Tony giật mình cầm điện thoại video, miệng khép nghe mẹ, mắt liếc máy giao dịch. An bưng mâm cơm vào, nhìn chồng, đặt mâm xuống mạnh hơn thường lệ. Phát Tài ôm heo đất chạy vào, heo rõ trong khung.
+- **0:08–0:14:** Tony cười nói trực tiếp, An và Phát Tài miệng khép: “Mẹ ơi, mẹ đang quay trần nhà, con ở đây này. Mẹ quay điện thoại lại đi mẹ.” Màn hình rung, thấy nửa trán Mẹ Phúc, mẹ nói qua điện thoại: “Quay thế này hả con? Sao mẹ thấy cái quạt?” Tony nghe miệng khép, cười bất lực.
+- **0:14–0:20:** Phát Tài nhảy vào khung hình, vẫy tay, heo đất giơ cao rõ 2 giây, nói: “Bà ơi, cháu ở đây! Bà nhìn cháu này!” An cười, đỡ heo cho con khỏi rơi, nói: “Mẹ đưa điện thoại xa mặt một chút là thấy cả nhà.” Tony miệng khép nhìn vợ con.
+- **0:20–0:26 Điểm treo cuối cảnh:** Màn hình mẹ vẫn chưa thấy rõ mặt, máy giao dịch rung lần hai, tin Khánh: “Chậm là hết đoạn đẹp!” Tony tay chạm máy giao dịch, An nhìn thẳng chồng, Phát Tài hỏi: “Bố ơi, bố nói chuyện với bà hay với điện thoại?” Tony khựng tay, chưa trả lời. Cắt cảnh ở câu hỏi treo.
+
+## Cảnh 2 mở rộng — Hướng dẫn mẹ, cười nhưng có căng thẳng
+An cầm điện thoại video, xoay nhẹ, nói: “Mẹ cầm ngang thế này, đưa xa một cánh tay.” Màn hình thấy Mẹ Phúc cười, tóc bạc búi thấp, áo nâu nhạt. Mẹ nói: “Thấy rồi, thấy Tony, thấy An, thấy Phát Tài rồi.” Tony cười, định nói thì máy giao dịch rung, anh liếc xuống. An không nói, chỉ kéo ghế cho Tony ngồi sát vợ con, đẩy máy giao dịch ra xa 10cm. Phát Tài chen vào: “Bà thấy heo của cháu chưa?” Mẹ cười: “Thấy heo rồi, heo béo hơn cháu.” Cả nhà cười, Tony vẫn liếc máy giao dịch lần cuối trước khi quay lại màn hình mẹ.
+
+## Cảnh 3 mở rộng — Heo đất khoe bà, gieo kỷ luật
+Phát Tài ôm heo đất đặt lên bàn cạnh mâm cơm, bỏ một đồng xu tay thật, tiếng xu rõ. Nói: “Bà ơi, heo của cháu không biết gỡ mà vẫn đầy.” Mẹ qua điện thoại: “Giống bà, mỗi ngày để dành một ít, cuối tháng có gà cho cháu.” An gắp thức ăn cho con, nói: “Phát Tài học bà đấy anh.” Tony cười, tay vô thức chạm máy giao dịch rồi rút về khi An nhìn. Heo đất ở tiền cảnh rõ 2 giây, điện thoại mẹ và máy giao dịch hai bên tạo tương phản.
+
+## Cảnh 4 mở rộng — Khánh kích, Tony dao động
+Cận máy giao dịch rung, tin Khánh: “Tony, đoạn đẹp đến rồi, vào nhanh, chậm là tiếc!” Biểu đồ nến xanh đỏ rõ chuyển động, không lộ sản phẩm. Tony đọc miệng khép, nuốt nước bọt. Mẹ qua điện thoại hỏi: “Tony, con đang nhìn gì đấy?” Tony giật mình: “Dạ con nhìn mẹ đây.” An nói nhỏ: “Anh nhìn mẹ hay nhìn máy, em biết hết.” Phát Tài ôm heo nhìn bố, không nói. Tony úp máy giao dịch một nửa, chưa tắt hẳn.
+
+## Cảnh 5 mở rộng — Lời hứa về quê bị nhắc
+Mẹ nói qua điện thoại: “Cuối tuần này con có về không? Mẹ để dành con gà nhà, Phát Tài về bà thịt cho cháu.” Phát Tài reo: “Cháu về, cháu về!” Tony lúng túng: “Con bận chút việc mẹ ạ, để con xem lịch.” An đặt đũa xuống, nói: “Việc của anh lúc nào cũng bận, mẹ chờ cả tháng rồi.” Không khí chùng xuống, mâm cơm nóng bốc khói, máy giao dịch rung nhẹ. Mẹ cười gượng: “Bận thì thôi con, mẹ hỏi vậy thôi.” Tony miệng khép, cúi đầu.
+
+## Cảnh 6 mở rộng — Câu đắt làm Tony đứng hình
+Cận màn hình Mẹ Phúc, mẹ vuốt tóc, nói chậm: “Mẹ học gọi video cả tuần, nhờ cô hàng xóm chỉ, chỉ để nhìn mặt con một lúc.” Tony đứng hình, tay rời khỏi máy giao dịch. An nhìn chồng, mắt đỏ nhẹ, không nói. Phát Tài ôm heo, hỏi nhỏ: “Bố ơi, bà học cả tuần thật hả bố?” Tony gật đầu, giọng nghẹn: “Ừ, bà học để nhìn bố con mình.” Máy giao dịch rung, không ai nhìn nữa trong 2 giây.
+
+## Cảnh 7 mở rộng — Lựa chọn khó, tắt thông báo
+Khánh gọi điện, chuông reo lớn, màn hình hiện tên Khánh FOMO. Tony nhìn máy, nhìn mẹ trên màn hình video, nhìn An và Phát Tài. An không giành máy, chỉ nói: “Anh tự chọn đi.” Tony hít sâu, bấm tắt thông báo tay thật, úp máy giao dịch xuống, đẩy ra xa mâm cơm. Nói với mẹ: “Mẹ ơi, tối nay con ở đây với mẹ, không đi đâu cả.” Mẹ cười: “Thế mới là con trai mẹ.” Phát Tài vỗ tay, heo đất rung nhẹ trên bàn.
+
+## Cảnh 8 mở rộng — Cả nhà trọn vẹn
+Tony, An, Phát Tài ngồi sát nhau trước camera, mẹ cười rõ mặt. Phát Tài giơ heo: “Bà ơi, cuối tuần cháu mang heo về, bà bỏ xu cho cháu nhé.” Mẹ cười: “Bà bỏ hai đồng luôn.” An gắp thức ăn cho Tony, nói: “Ăn cơm đi anh, mẹ đang nhìn anh ăn đấy.” Tony ăn miếng cơm đầu tiên trọn vẹn, cười: “Mẹ ăn cơm chưa?” Mẹ nói: “Mẹ ăn rồi, nhìn con cháu ăn là mẹ no.” Máy giao dịch úp xa, không rung nữa.
+
+## Cảnh 9 mở rộng — Chốt ngày về quê
+Tony nói rõ: “Chủ nhật này con đưa An và Phát Tài về quê, sáng đi sớm, con hứa.” An lấy điện thoại ghi lịch, nói: “Em ghi lịch rồi, anh không trốn được đâu.” Phát Tài nhảy lên: “Cháu về ăn gà bà!” Mẹ qua điện thoại cười lớn: “Thế mẹ yên tâm rồi, mẹ chuẩn bị gà.” Tony nhìn mẹ, nói: “Mẹ giữ sức khỏe, chủ nhật con về.” Màn hình mẹ gật đầu, mắt cười.
+
+## Cảnh 10 mở rộng — Sáng hôm sau, gặt gieo
+Sáng ban mai, Tony đặt lịch điện thoại “Chủ nhật về quê với mẹ” rõ nét, bỏ xu vào heo cùng Phát Tài tay thật. Tin Anh Đức hiện: “Kỷ luật với gia đình cũng là kỷ luật.” Tony đọc miệng khép, mỉm cười. An đặt bữa sáng, nói: “Tony muốn Phát Tài, nhưng nhà mình phải bình an trước.” Điện thoại video mẹ cười trên bàn, Phát Tài vẫy tay: “Bà ơi, chủ nhật cháu về!” Hình kết cả nhà ăn sáng, heo đất tiền cảnh, máy giao dịch úp xa. Giọng nền câu chốt, chữ cuối câu hỏi, dòng miễn trừ.
