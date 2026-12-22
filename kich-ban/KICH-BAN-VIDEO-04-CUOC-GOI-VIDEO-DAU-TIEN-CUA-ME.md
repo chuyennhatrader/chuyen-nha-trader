@@ -130,3 +130,131 @@ Tony nói rõ: “Chủ nhật này con đưa An và Phát Tài về quê, sáng
 
 ## Cảnh 10 mở rộng — Sáng hôm sau, gặt gieo
 Sáng ban mai, Tony đặt lịch điện thoại “Chủ nhật về quê với mẹ” rõ nét, bỏ xu vào heo cùng Phát Tài tay thật. Tin Anh Đức hiện: “Kỷ luật với gia đình cũng là kỷ luật.” Tony đọc miệng khép, mỉm cười. An đặt bữa sáng, nói: “Tony muốn Phát Tài, nhưng nhà mình phải bình an trước.” Điện thoại video mẹ cười trên bàn, Phát Tài vẫy tay: “Bà ơi, chủ nhật cháu về!” Hình kết cả nhà ăn sáng, heo đất tiền cảnh, máy giao dịch úp xa. Giọng nền câu chốt, chữ cuối câu hỏi, dòng miễn trừ.
+
+---
+
+# BẢN THOẠI DÀY TỪNG CẢNH — sửa 22/12/2026
+
+> Bài học ghi lại: lời thoại trong một cảnh quá ít sẽ tạo khoảng trống. Mỗi cảnh 22–26 giây phải có 6–10 lượt thoại nối nhau, một người nói một lúc, người nghe miệng khép, phản ứng bằng mắt/tay/đạo cụ giữa các lượt thoại. Kịch bản sửa xong tự up GitHub luôn, không chờ Sếp Thịnh phê duyệt từng lần sửa; phê duyệt chỉ áp dụng cho sản xuất/đăng video.
+
+## Cảnh 1 thoại dày — Hook trần nhà + FOMO
+Mẹ qua điện thoại: “Tony ơi, sao mẹ chỉ thấy trần nhà, con đâu rồi?”
+Tony: “Mẹ ơi, con đây, mẹ đang quay trần nhà rồi.”
+Mẹ: “Quay trần nhà là sao? Mẹ bấm đúng mặt con mà.”
+An: “Mẹ quay điện thoại lại, đưa xa mặt một chút ạ.”
+Phát Tài: “Bà ơi, cháu ở đây! Bà nhìn cháu này!”
+Mẹ: “Nghe tiếng Phát Tài rồi, sao chưa thấy cháu?”
+Tony: “Mẹ đưa máy ra xa, đừng dí sát mặt mẹ.”
+Phát Tài: “Bà ơi, heo của cháu cũng ở đây!”
+An: “Từ từ con, để bà xoay máy đã.”
+Mẹ: “Thấy cái quạt rồi, Tony đâu?”
+Tony liếc máy giao dịch rung, An nhìn chồng.
+Phát Tài: “Bố ơi, bố nói chuyện với bà hay với điện thoại?”
+Tony khựng tay, chưa trả lời. Cắt cảnh.
+
+## Cảnh 2 thoại dày
+An: “Mẹ cầm ngang thế này, đưa xa một cánh tay ạ.”
+Mẹ: “Thế này hả con? Thấy rồi, thấy Tony rồi!”
+Tony: “Con đây mẹ, mẹ thấy An với Phát Tài chưa?”
+Mẹ: “Thấy An rồi, Phát Tài đâu, sao trốn bà?”
+Phát Tài: “Cháu đây bà, cháu ôm heo này!”
+Mẹ: “Heo béo hơn cháu rồi đấy.”
+An: “Mẹ ăn cơm chưa ạ?”
+Mẹ: “Mẹ ăn rồi, gọi nhìn con cháu một lúc thôi.”
+Tony: “Mẹ học gọi video giỏi thế này rồi à?”
+Mẹ: “Học cả tuần đấy, suýt bỏ cuộc mấy lần.”
+Máy giao dịch rung, Tony liếc xuống, An kéo ghế chồng sát vợ con.
+
+## Cảnh 3 thoại dày
+Phát Tài bỏ xu vào heo: “Bà ơi, heo của cháu không biết gỡ mà vẫn đầy.”
+Mẹ: “Giống bà, mỗi ngày để dành một ít.”
+An: “Phát Tài học bà đấy anh.”
+Tony: “Con học bà, bố học con vậy.”
+Phát Tài: “Bố học heo đi, heo không rung điện thoại.”
+Mẹ: “Heo không rung, bố nó mới rung.”
+An cười: “Mẹ nói đúng quá ạ.”
+Tony: “Cả nhà trêu con thế này con chịu sao nổi.”
+Mẹ: “Trêu cho con nhớ nhà thôi.”
+Heo đất tiền cảnh rõ, máy giao dịch rung nhẹ.
+
+## Cảnh 4 thoại dày
+Khánh tin nhắn hiện rõ, Tony đọc miệng khép.
+Mẹ: “Tony, con đang nhìn gì đấy?”
+Tony: “Dạ con nhìn mẹ đây ạ.”
+An nhỏ: “Anh nhìn mẹ hay nhìn máy, em biết hết.”
+Phát Tài: “Bố nhìn bà đi, bà đang chờ bố.”
+Tony: “Bố nhìn bà đây, con đừng mách bà.”
+Mẹ: “Mách gì thế Phát Tài?”
+Phát Tài: “Bố hay nhìn điện thoại lúc ăn cơm bà ạ.”
+An: “Con nói thật quá rồi đấy.”
+Tony úp máy giao dịch một nửa: “Hôm nay bố không nhìn nữa.”
+
+## Cảnh 5 thoại dày
+Mẹ: “Cuối tuần này con có về không?”
+Phát Tài: “Cháu về, cháu về ăn gà bà!”
+Mẹ: “Bà để dành con gà nhà cho cháu.”
+Tony: “Con bận chút việc mẹ ạ, để con xem lịch.”
+An: “Việc của anh lúc nào cũng bận.”
+Mẹ: “Bận thì thôi con, mẹ hỏi vậy thôi.”
+An: “Mẹ chờ cả tháng rồi anh.”
+Tony: “Anh biết, anh đang sắp xếp.”
+Phát Tài: “Bố sắp xếp nhanh lên, gà chờ cháu.”
+Mẹ cười gượng: “Gà không chờ được lâu đâu con.”
+
+## Cảnh 6 thoại dày
+Mẹ chậm: “Mẹ học gọi video cả tuần, nhờ cô hàng xóm chỉ.”
+Tony: “Mẹ học vất vả thế ạ?”
+Mẹ: “Chỉ để nhìn mặt con một lúc thôi.”
+An mắt đỏ: “Mẹ thương anh nhất nhà đấy.”
+Phát Tài: “Bố ơi, bà học cả tuần thật hả bố?”
+Tony nghẹn: “Ừ, bà học để nhìn bố con mình.”
+Mẹ: “Nhìn thấy con cháu khỏe là mẹ yên tâm.”
+Tony: “Con xin lỗi mẹ, con hay quên gọi về.”
+Mẹ: “Không sao, hôm nay gọi được là mẹ vui rồi.”
+Máy giao dịch rung, không ai nhìn trong 2 giây.
+
+## Cảnh 7 thoại dày
+Khánh gọi, chuông reo.
+An: “Anh tự chọn đi, em không giành máy đâu.”
+Phát Tài: “Bố chọn bà đi bố.”
+Mẹ: “Có việc gấp thì con cứ nghe, mẹ chờ được.”
+Tony nhìn mẹ, nhìn vợ con, tắt thông báo tay thật.
+Tony: “Không mẹ ạ, tối nay con ở đây với mẹ.”
+An: “Thế mới là chồng em.”
+Mẹ: “Thế mới là con trai mẹ.”
+Phát Tài vỗ tay: “Bố thắng điện thoại rồi!”
+Tony cười: “Bố thắng nhờ heo của con đấy.”
+
+## Cảnh 8 thoại dày
+Phát Tài giơ heo: “Bà ơi, cuối tuần cháu mang heo về.”
+Mẹ: “Bà bỏ hai đồng xu luôn cho cháu.”
+An gắp thức ăn: “Ăn cơm đi anh, mẹ đang nhìn anh ăn đấy.”
+Tony ăn: “Mẹ ăn cơm chưa ạ?”
+Mẹ: “Mẹ ăn rồi, nhìn con cháu ăn là mẹ no.”
+An: “Mẹ ăn thêm chút nữa cho khỏe ạ.”
+Mẹ: “Mẹ khỏe, chỉ nhớ con cháu thôi.”
+Phát Tài: “Cháu cũng nhớ bà, cháu về sớm.”
+Tony: “Chủ nhật cả nhà về sớm với mẹ.”
+
+## Cảnh 9 thoại dày
+Tony rõ: “Chủ nhật này con đưa An và Phát Tài về quê.”
+An ghi lịch: “Em ghi lịch rồi, anh không trốn được đâu.”
+Phát Tài nhảy: “Cháu về ăn gà bà!”
+Mẹ cười: “Thế mẹ yên tâm rồi, mẹ chuẩn bị gà.”
+Tony: “Mẹ giữ sức khỏe, đừng làm nhiều.”
+Mẹ: “Mẹ làm cho con cháu ăn là mẹ vui.”
+An: “Con về phụ mẹ nấu ạ.”
+Phát Tài: “Cháu phụ bà cho gà ăn.”
+Mẹ: “Cả nhà về là nhà mình đông vui rồi.”
+
+## Cảnh 10 thoại dày
+Tony đặt lịch rõ: “Chủ nhật về quê với mẹ.”
+Phát Tài bỏ xu: “Heo ăn một đồng, chuẩn bị về quê.”
+An: “Tony muốn Phát Tài, nhưng nhà mình phải bình an trước.”
+Tony đọc tin Anh Đức miệng khép, mỉm cười.
+Tony: “Kỷ luật với gia đình cũng là kỷ luật, đúng thật.”
+Phát Tài vẫy tay vào điện thoại: “Bà ơi, chủ nhật cháu về!”
+Mẹ qua điện thoại: “Bà chờ cháu, bà chờ cả nhà.”
+An: “Ăn sáng đi anh, hôm nay không điện thoại.”
+Tony úp máy giao dịch: “Hôm nay nhà mình trước.”
+Giọng nền câu chốt, chữ cuối, miễn trừ.
