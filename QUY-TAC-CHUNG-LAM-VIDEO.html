@@ -500,5 +500,9 @@
 <p>Lỗi không đồng bộ giữa cảnh thực tế và màn hình gọi video call trên điện thoại không được lặp lại. Màn hình video call phải khớp cảnh thật về: người đang gọi, khuôn mặt/tuổi/trang phục, góc máy, hướng nhìn, ánh sáng/màu sắc, bối cảnh phía sau, vị trí điện thoại trên bàn/tay cầm, và trạng thái miệng khi nói/nghe. Người trên màn hình chỉ mở miệng khi nhân vật đó nói qua loa; người trong cảnh thật nghe thì miệng khép. Không để màn hình hiện khuôn mặt khác, trẻ/già khác, trang phục khác, nền khác hoặc biểu cảm không khớp thoại.</p>
 <p>QA bắt buộc dừng hình cận điện thoại và cảnh rộng cùng thời điểm để so sánh hai lớp hình: mặt trên màn hình, mặt thật, heo đất/đạo cụ, bàn ăn, ánh đèn và hướng mắt. Nếu AI tạo màn hình lệch, phải quay/làm lại clip chứa nó hoặc dựng màn hình bằng hậu kỳ khớp ảnh tham chiếu nhân vật, không xuất bản lỗi đồng bộ.</p>
 </section>
+
+<section><h2>Khớp lời nói và miệng, sửa khẩu hình (chốt 24/12/2026)</h2>
+<p>Lời nói và miệng không khớp là lỗi phải sửa ngay trong lượt dựng lại, không ghép bản hoàn chỉnh từ phần còn lệch miệng. Rà từng câu: đúng người nói mới cử động miệng, khẩu hình khớp nhịp lời, mở/đóng miệng đúng âm tiết và dừng đúng cuối câu; người nghe miệng khép. Đoạn nào không sửa được khẩu hình thì dựng lại đoạn đó. Hai đoạn/tập cuối cũng phải đạt cùng tiêu chuẩn trước khi gửi. QA nghe/xem từng câu đối chiếu kịch bản, ghi mốc giây lệch rõ nhất và kiểm tra lại sau sửa.</p>
+</section>
 </body>
 </html>
