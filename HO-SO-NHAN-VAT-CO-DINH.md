@@ -53,3 +53,6 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 - Chỉ nói giao dịch chung chung; không sản phẩm, mã, khung thời gian, giá, logo, tín hiệu, hứa lợi nhuận.
 - Không phụ đề thoại; điện thoại/biểu đồ/số dư rõ nét và trực quan; đồng nhất thời gian/ánh sáng; tách rõ nhắn tin/gọi điện/nói trực tiếp và khớp miệng.
 - Cuối mọi kịch bản chép nguyên checklist bắt buộc và ghi lại yêu cầu chỉnh sửa của Sếp Thịnh cho kịch bản đó.
+
+## Huy - nhân vật lừa đảo online
+30 tuổi, cười gian, áo tối, cầm điện thoại, chuyên lừa đảo coin/chuyển nhầm/deepfake/vé giả. Khánh FOMO chỉ dùng cho FOMO.
