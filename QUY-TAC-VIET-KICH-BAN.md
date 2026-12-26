@@ -15,4 +15,4 @@
 Mỗi series/video chọn 2-3 khung cảnh khác nhau, không lặp bếp quá nhiều, trong một tập không chuyển cảnh thay đổi quá nhiều gây không thật.
 Cấm lặp thoại giữa các cảnh/tập. Mỗi cảnh thoại riêng nối tiếp câu chuyện, kiểm tra trùng câu trước khi gửi.
 Nhân vật Huy chuyên lừa đảo online, Khánh FOMO chỉ dùng cho FOMO.
-Mỗi cảnh phải có ít nhất 4-8 lời thoại, kiểm đếm từng cảnh trước khi gửi.
+Mỗi cảnh phải có ít nhất 4-6 lời thoại, kiểm đếm từng cảnh trước khi gửi.
