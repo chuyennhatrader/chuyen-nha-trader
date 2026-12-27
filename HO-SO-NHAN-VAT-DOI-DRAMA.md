@@ -4,7 +4,22 @@ Khóa ngày 27/12/2026 theo yêu cầu của anh Hoàng. Mọi kịch bản Đ�
 
 Câu nhớ thương hiệu: **“Đời thật còn drama hơn phim.”**
 
-Ảnh tham chiếu dự kiến nằm trong thư mục `nhan-vat-co-dinh/` của dự án Đời Drama: `ba-tu-lanh.webp`, `minh-khang.webp`, `thu-ha.webp`, `be-bong.webp`, `ong-duc.webp`, `lan-anh.webp`, `chi-mai.webp`, `tuan-anh.webp`, `ngoc-tram.webp`, `ba-sau.webp`. Khi chưa có ảnh khóa, kịch bản phải mô tả đúng ngoại hình/trang phục/giọng trong hồ sơ này ở từng cảnh.
+## Ảnh khóa nhân vật (đã duyệt ngày 27/12/2026)
+
+Ảnh khóa chính thức của 10 nhân vật nằm trong thư mục [`nhan-vat-co-dinh/`](https://github.com/chuyennhatrader/chuyen-nha-trader/tree/main/nhan-vat-co-dinh). Mọi AI/đội sản xuất làm video Đời Drama phải mở đúng ảnh khóa của nhân vật xuất hiện trong tập và giữ nguyên khuôn mặt, vóc dáng, trang phục cơ bản theo ảnh. Link trực tiếp (raw) dưới đây mở/tải được ảnh ngay, không cần đăng nhập GitHub.
+
+| Nhân vật | Ảnh khóa | Link trực tiếp |
+|---|---|---|
+| **Bà Tư Lành** | <img src="nhan-vat-co-dinh/ba-tu-lanh.webp" alt="Bà Tư Lành" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/ba-tu-lanh.webp |
+| **Minh Khang** | <img src="nhan-vat-co-dinh/minh-khang.webp" alt="Minh Khang" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/minh-khang.webp |
+| **Thu Hà** | <img src="nhan-vat-co-dinh/thu-ha.webp" alt="Thu Hà" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/thu-ha.webp |
+| **Bé Bông** | <img src="nhan-vat-co-dinh/be-bong.webp" alt="Bé Bông" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/be-bong.webp |
+| **Ông Đức** | <img src="nhan-vat-co-dinh/ong-duc.webp" alt="Ông Đức" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/ong-duc.webp |
+| **Lan Anh** | <img src="nhan-vat-co-dinh/lan-anh.webp" alt="Lan Anh" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/lan-anh.webp |
+| **Chị Mai** | <img src="nhan-vat-co-dinh/chi-mai.webp" alt="Chị Mai" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/chi-mai.webp |
+| **Tuấn Anh** | <img src="nhan-vat-co-dinh/tuan-anh.webp" alt="Tuấn Anh" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/tuan-anh.webp |
+| **Ngọc Trâm** | <img src="nhan-vat-co-dinh/ngoc-tram.webp" alt="Ngọc Trâm" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/ngoc-tram.webp |
+| **Bà Sáu** | <img src="nhan-vat-co-dinh/ba-sau.webp" alt="Bà Sáu" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/nhan-vat-co-dinh/ba-sau.webp |
 
 ## Sơ đồ quan hệ chính
 
