@@ -206,12 +206,15 @@ Khi anh Hoàng nhấn tải xuống, luôn hỏi vị trí lưu file để anh c
 
 ## Cách dùng trong kịch bản sau này
 
-Mỗi file kịch bản chỉ cần chèn **2 đường link** ở đầu file:
+Mỗi file kịch bản chỉ cần chèn **3 đường link** ở đầu file, không ghi tắt:
 
-1. **Hồ sơ nhân vật cố định** — mô tả chi tiết và ảnh mẫu các nhân vật đã khóa.
-2. **Quy tắc chung làm video** — chính file này.
+1. **Hồ sơ nhân vật cố định**: https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Doi-Drama/HO-SO-NHAN-VAT-DOI-DRAMA.md
+2. **Quy tắc chung làm video** (chính file này): https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Doi-Drama/QUY-TAC-CHUNG-LAM-VIDEO-DOI-DRAMA.md
+3. **Quy tắc viết kịch bản**: https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Doi-Drama/QUY-TAC-VIET-KICH-BAN-DOI-DRAMA.md
 
-Đội sản xuất và AI khác đọc 2 link trước khi làm. Kịch bản không cần giải thích lại toàn bộ quy tắc chung.
+Ảnh khóa nhân vật: https://github.com/chuyennhatrader/chuyen-nha-trader/tree/main/Doi-Drama/doi-drama-nhan-vat-co-dinh
+
+Đội sản xuất và AI khác đọc 3 link trước khi làm. Kịch bản không cần giải thích lại toàn bộ quy tắc chung.
 
 ---
 
