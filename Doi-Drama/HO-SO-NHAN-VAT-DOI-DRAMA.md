@@ -145,11 +145,11 @@ Câu nhớ thương hiệu: **“Đời thật còn drama hơn phim.”**
 
 ## Nhân vật series lớp học (bổ sung ngày 27/12/2026)
 
-Dàn nhân vật trường lớp dùng cho kịch bản lớp học “Không có tiền thì sinh con làm gì?!” và các tập tiếp theo cùng bối cảnh. Hồ sơ chi tiết và kịch bản nằm trong thư mục [Lop-Hoc](https://github.com/chuyennhatrader/chuyen-nha-trader/tree/main/Doi-Drama/Lop-Hoc). Các nhân vật này dùng song song với 10 nhân vật cố định ở trên, không thay thế.
+Dàn nhân vật trường lớp dùng cho kịch bản lớp học “Không có tiền thì sinh con làm gì?!” và các tập tiếp theo cùng bối cảnh. Các nhân vật này dùng song song với 10 nhân vật cố định ở trên, không thay thế.
 
 ## Ảnh khóa nhân vật
 
-Ảnh khóa chính thức nằm trong thư mục `lop-hoc-nhan-vat-co-dinh/`, đã duyệt ngày 27/12/2026 (mỗi nhân vật 3 kiểu dọc 9:16, anh Hoàng chọn: Thầy Dũng kiểu 1, Nam kiểu 3, My kiểu 3, Phong kiểu 3, Mẹ của Nam kiểu 3). Tên file chính thức:
+Ảnh khóa chính thức nằm trong thư mục `doi-drama-nhan-vat-co-dinh/`, đã duyệt ngày 27/12/2026 (mỗi nhân vật 3 kiểu dọc 9:16, anh Hoàng chọn: Thầy Dũng kiểu 1, Nam kiểu 3, My kiểu 3, Phong kiểu 3, Mẹ của Nam kiểu 3). Tên file chính thức:
 
 - Thầy Dũng: `thay-dung.webp`
 - Nam: `nam.webp`
@@ -160,13 +160,13 @@ Dàn nhân vật trường lớp dùng cho kịch bản lớp học “Không c�
 
 | Nhân vật | Ảnh khóa | Link trực tiếp |
 |---|---|---|
-| **Thầy Dũng** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/thay-dung.webp" alt="Thầy Dũng" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/thay-dung.webp |
-| **Nam** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/nam.webp" alt="Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/nam.webp |
-| **My** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/my.webp" alt="My" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/my.webp |
-| **Phong** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/phong.webp" alt="Phong" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/phong.webp |
-| **Mẹ của Nam** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/me-cua-nam.webp" alt="Mẹ của Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/me-cua-nam.webp |
+| **Thầy Dũng** | <img src="doi-drama-nhan-vat-co-dinh/thay-dung.webp" alt="Thầy Dũng" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/doi-drama-nhan-vat-co-dinh/thay-dung.webp |
+| **Nam** | <img src="doi-drama-nhan-vat-co-dinh/nam.webp" alt="Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/doi-drama-nhan-vat-co-dinh/nam.webp |
+| **My** | <img src="doi-drama-nhan-vat-co-dinh/my.webp" alt="My" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/doi-drama-nhan-vat-co-dinh/my.webp |
+| **Phong** | <img src="doi-drama-nhan-vat-co-dinh/phong.webp" alt="Phong" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/doi-drama-nhan-vat-co-dinh/phong.webp |
+| **Mẹ của Nam** | <img src="doi-drama-nhan-vat-co-dinh/me-cua-nam.webp" alt="Mẹ của Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/doi-drama-nhan-vat-co-dinh/me-cua-nam.webp |
 
-Thư mục ảnh: https://github.com/chuyennhatrader/chuyen-nha-trader/tree/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh
+Thư mục ảnh: https://github.com/chuyennhatrader/chuyen-nha-trader/tree/main/Doi-Drama/doi-drama-nhan-vat-co-dinh
 
 Mọi AI/đội sản xuất phải mở đúng ảnh khóa của nhân vật xuất hiện trong tập và giữ nguyên khuôn mặt, vóc dáng, trang phục cơ bản theo ảnh.
 
