@@ -160,11 +160,11 @@ Dàn nhân vật trường lớp dùng cho kịch bản lớp học “Không c�
 
 | Nhân vật | Ảnh khóa | Link trực tiếp |
 |---|---|---|
-| **Thầy Dũng** | <img src="lop-hoc-nhan-vat-co-dinh/thay-dung.webp" alt="Thầy Dũng" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/thay-dung.webp |
-| **Nam** | <img src="lop-hoc-nhan-vat-co-dinh/nam.webp" alt="Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/nam.webp |
-| **My** | <img src="lop-hoc-nhan-vat-co-dinh/my.webp" alt="My" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/my.webp |
-| **Phong** | <img src="lop-hoc-nhan-vat-co-dinh/phong.webp" alt="Phong" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/phong.webp |
-| **Mẹ của Nam** | <img src="lop-hoc-nhan-vat-co-dinh/me-cua-nam.webp" alt="Mẹ của Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/me-cua-nam.webp |
+| **Thầy Dũng** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/thay-dung.webp" alt="Thầy Dũng" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/thay-dung.webp |
+| **Nam** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/nam.webp" alt="Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/nam.webp |
+| **My** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/my.webp" alt="My" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/my.webp |
+| **Phong** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/phong.webp" alt="Phong" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/phong.webp |
+| **Mẹ của Nam** | <img src="Lop-Hoc/lop-hoc-nhan-vat-co-dinh/me-cua-nam.webp" alt="Mẹ của Nam" width="180"> | https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh/me-cua-nam.webp |
 
 Thư mục ảnh: https://github.com/chuyennhatrader/chuyen-nha-trader/tree/main/Doi-Drama/Lop-Hoc/lop-hoc-nhan-vat-co-dinh
 
