@@ -221,3 +221,10 @@ Mỗi file kịch bản chỉ cần chèn **3 đường link** ở đầu file, 
 *“Đời thật còn drama hơn phim.”*
 
 Quy tắc chung làm video — Đời Drama. Bản quy tắc áp dụng cho mọi kịch bản mới; khi có yêu cầu sửa mới, file này được cập nhật tại cùng một địa chỉ.
+
+## Quy tắc ảnh bìa đa nền tảng (bổ sung ngày 27/12/2026)
+
+- Ảnh bìa dọc 9:16 dùng chung cho Facebook, TikTok, YouTube Shorts và các mạng xã hội khác: chữ tiêu đề đặt ở giữa trung tâm màn hình, không đặt ở phía trên cùng hay phía dưới cùng để tránh bị giao diện từng nền tảng che mất (nút bấm, caption, thanh tiến trình).
+- Trên ảnh bìa không ghi chữ “Seri” hay số seri/tập; chỉ ghi tên kênh “ĐỜI DRAMA”, tiêu đề hook lớn ở trung tâm và một dòng phụ ngắn nếu cần.
+- Tiêu đề hook chữ lớn, tương phản mạnh, đọc rõ trên điện thoại; mặt nhân vật chính không bị chữ che.
+- Ảnh bìa thiết kế riêng, chèn 0,5 giây đầu video, âm thanh gốc lùi 0,5 giây cho khớp.
