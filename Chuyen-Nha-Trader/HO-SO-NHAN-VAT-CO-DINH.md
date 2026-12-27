@@ -8,9 +8,9 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## 1. Tony — nhân vật chính, kiểu 2
 
-![Tony](anh-nhan-vat/tony.svg)
+![Tony](anh-nhan-vat/tony.webp)
 
-Ảnh khóa Tony: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/tony.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/tony.svg)
+Ảnh khóa Tony: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/tony.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/tony.webp)
 
 - 32 tuổi, mặt tròn thân thiện, tóc đen ngắn gọn, sạch râu, áo polo xanh navy.
 - Người giao dịch, gắn thương hiệu Tony Trader.
@@ -21,9 +21,9 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## 2. An — vợ Tony, kiểu 2
 
-![An](anh-nhan-vat/an.svg)
+![An](anh-nhan-vat/an.webp)
 
-Ảnh khóa An: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/an.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/an.svg)
+Ảnh khóa An: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/an.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/an.webp)
 
 - 29 tuổi, mặt sáng thân thiện, tóc đen ngang vai, váy/áo nhà xanh nhạt.
 - Nhẹ nhàng, thực tế, hài nhẹ, không phán xét, không quát mắng, không khóc nặng.
@@ -32,9 +32,9 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## 3. Phát Tài — con trai Tony và An, kiểu 1
 
-![Phát Tài](anh-nhan-vat/phat-tai.svg)
+![Phát Tài](anh-nhan-vat/phat-tai.webp)
 
-Ảnh khóa Phát Tài: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/phat-tai.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/phat-tai.svg)
+Ảnh khóa Phát Tài: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/phat-tai.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/phat-tai.webp)
 
 - 6 tuổi, mặt tròn dễ thương, tóc đen ngắn, áo vàng, thường cầm heo đất nhỏ.
 - Ngây thơ, hay nói câu thật khiến Tony tỉnh ra.
@@ -42,9 +42,9 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## 4. Mẹ Phúc — mẹ Tony, kiểu 1
 
-![Mẹ Phúc](anh-nhan-vat/me-phuc.svg)
+![Mẹ Phúc](anh-nhan-vat/me-phuc.webp)
 
-Ảnh khóa Mẹ Phúc: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/me-phuc.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/me-phuc.svg)
+Ảnh khóa Mẹ Phúc: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/me-phuc.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/me-phuc.webp)
 
 - 63 tuổi, mặt tròn hiền, tóc bạc búi thấp, áo nâu nhạt, bối cảnh hiên nhà quê.
 - Ít nói, chỉ quan tâm con ăn ngủ ra sao, không hiểu giao dịch, không phán xét.
@@ -52,9 +52,9 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## 5. Anh Đức — người anh kỷ luật, kiểu 2
 
-![Anh Đức](anh-nhan-vat/anh-duc.svg)
+![Anh Đức](anh-nhan-vat/anh-duc.webp)
 
-Ảnh khóa Anh Đức: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/anh-duc.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/anh-duc.svg)
+Ảnh khóa Anh Đức: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/anh-duc.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/anh-duc.webp)
 
 - 38 tuổi, mặt mạnh mẽ thân thiện, tóc đen gọn, áo trắng xắn tay, bối cảnh quán cà phê sáng.
 - Người đi trước, kỷ luật, nhắc Tony cắt lỗ, dừng đúng giờ, nói thật với gia đình.
@@ -62,9 +62,9 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## 6. Khánh FOMO — bạn nhóm chat, kiểu 3
 
-![Khánh FOMO](anh-nhan-vat/khanh-fomo.svg)
+![Khánh FOMO](anh-nhan-vat/khanh-fomo.webp)
 
-Ảnh khóa Khánh FOMO: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/khanh-fomo.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/khanh-fomo.svg)
+Ảnh khóa Khánh FOMO: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/khanh-fomo.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/khanh-fomo.webp)
 
 - 26 tuổi, mặt trẻ năng lượng, tóc đen rối nhẹ, áo khoác đỏ, hay giơ điện thoại ăn mừng.
 - Hay khoe lãi, kích FOMO và sĩ diện của Tony. Hài cường điệu nhưng không chế giễu ác ý.
@@ -80,7 +80,7 @@ Câu nhớ thương hiệu: **“Tony muốn Phát Tài, nhưng An chỉ mong nh
 
 ## Huy - nhân vật lừa đảo online
 
-![Huy](anh-nhan-vat/huy.svg)
+![Huy](anh-nhan-vat/huy.webp)
 
-Ảnh khóa Huy: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/huy.svg) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/huy.svg)
+Ảnh khóa Huy: [xem trên GitHub](https://github.com/chuyennhatrader/chuyen-nha-trader/blob/main/Chuyen-Nha-Trader/anh-nhan-vat/huy.webp) · [link raw](https://raw.githubusercontent.com/chuyennhatrader/chuyen-nha-trader/main/Chuyen-Nha-Trader/anh-nhan-vat/huy.webp)
 30 tuổi, cười gian, áo tối, cầm điện thoại, chuyên lừa đảo coin/chuyển nhầm/deepfake/vé giả. Khánh FOMO chỉ dùng cho FOMO.
